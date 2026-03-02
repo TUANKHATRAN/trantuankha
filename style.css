@@ -1,0 +1,71 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* A - MENU */
+.menu {
+    background-color: #222;
+    padding: 15px;
+    text-align: center;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    margin: 0 20px;
+    font-weight: bold;
+}
+
+.menu a:hover {
+    color: yellow;
+}
+
+/* Banner */
+.banner {
+    width: 100%;
+    height: 250px;
+    background: url("banner.jpg") no-repeat center;
+    background-size: cover;
+}
+
+/* B + C Layout */
+.container {
+    display: flex;
+    height: 500px;
+}
+
+/* B - Link */
+.sidebar {
+    width: 25%;
+    background-color: #f4f4f4;
+    padding: 20px;
+}
+
+.sidebar a {
+    display: block;
+    margin-bottom: 15px;
+    text-decoration: none;
+    color: black;
+}
+
+.sidebar a:hover {
+    color: red;
+}
+
+/* C - Nội dung */
+.content {
+    width: 75%;
+}
+
+iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+/* D - About */
+.about {
+    padding: 50px;
+    text-align: center;
+}
